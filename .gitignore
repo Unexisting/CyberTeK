@@ -1,0 +1,28 @@
+# Local logs and install transcripts
+*.log
+iiab-install.txt
+
+# Python/runtime caches
+__pycache__/
+*.py[cod]
+
+# Generated artifacts
+artifacts/
+*.tar.gz
+*.zip
+
+# Large offline content and runtime data
+offline-internet/
+*.zim
+*.zim.meta4
+*.part
+
+# User files that are not part of the project
+Downloads/
+Documents/
+Music/
+Pictures/
+Public/
+Templates/
+Videos/
+

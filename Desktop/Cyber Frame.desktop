@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Cyber Frame
+Comment=Offline internet, local AI, diagnostics, recovery, and authorized audit tools
+Exec=@HOME@/cyberdeck-toolbox/cyber-frame.sh
+Icon=utilities-terminal
+Terminal=false
+Categories=Utility;
+StartupNotify=true

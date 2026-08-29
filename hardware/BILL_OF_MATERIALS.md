@@ -6,7 +6,7 @@ Prices and marketplace listings change. The prototype prices below are approxima
 |---|---|---|
 | Main board | Orange Pi 6 Plus | [Official product page](https://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-6-Plus.html) |
 | Storage | 512 GB M.2 2280 NVMe SSD | Available from mainstream electronics suppliers, Amazon or eBay; select NVMe/PCIe, not M.2 SATA |
-| Wireless | Compatible M.2 Wi-Fi + Bluetooth module, approximately £15 in the prototype | Verify the key type, antenna connections, Linux driver support and access-point mode support; record the exact tested model in your build notes |
+| Wireless | [AX210NGW M.2 Wi-Fi 6E + Bluetooth 5.3 module](https://amzn.eu/d/023CJn4u), approximately £15 in the prototype | Tri-band 2.4/5/6 GHz, 160 MHz, 802.11ax, WPA3 and MU-MIMO are advertised by the listing. Verify socket key, antenna connections, Linux kernel/firmware support and access-point mode support |
 | Display | Wisecoco 7-inch standalone USB-C touchscreen | AliExpress listing used for the prototype: **exact link to be supplied by the project owner** |
 | Display cable | Full-featured USB-C video cable, approximately £5 in the prototype | Amazon, eBay or electronics supplier; it must carry video/data and required power—charge-only cables will not work |
 | Main power | Power supply suitable for the selected Orange Pi 6 Plus configuration | Follow the board manufacturer's current voltage/current specification |
